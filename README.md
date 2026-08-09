@@ -19,7 +19,7 @@ As respostas foram convertidas para uma escala numérica de 1 a 5 e agrupadas po
 Foram testados valores de `k` entre 2 e 10, utilizando o **coeficiente de Silhueta** para avaliar os agrupamentos.
 
 O melhor resultado foi obtido com **k = 2**, apresentando coeficiente de Silhueta de **0,2873**.
-![Visualização doa silhuenta(static/img/Resultado.png)
+![Visualização doa silhuenta(static/img/grafico_silhouette.png)
 
 ## 📊 Resultado
 
