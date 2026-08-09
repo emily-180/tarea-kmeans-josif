@@ -19,7 +19,10 @@ As respostas foram convertidas para uma escala numérica de 1 a 5 e agrupadas po
 Foram testados valores de `k` entre 2 e 10, utilizando o **coeficiente de Silhueta** para avaliar os agrupamentos.
 
 O melhor resultado foi obtido com **k = 2**, apresentando coeficiente de Silhueta de **0,2873**.
-![Visualização doa silhuenta(static/img/grafico_silhouette.png)
+
+![Visualização da silhueta](static/img/grafico_silhouette.png).
+
+Observação: a inércia ElBow também foi utilizada como critério auxiliar na análise dos agrupamentos. Entretanto, para fins de apresentação no artigo, foi considerado o coeficiente de Silhueta na definição do número de clusters.
 
 ## 📊 Resultado
 
