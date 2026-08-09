@@ -56,12 +56,6 @@ Instale as dependências:
 pip install -r requirements.txt
 ```
 
-Execute o notebook:
-
-```bash
-jupyter notebook
-```
-
 ## 🎓 Contexto
 
 Projeto acadêmico desenvolvido durante a disciplina de **Machine Learning** e utilizado como base para trabalho apresentado na **Jornada Científica do IFSULDEMINAS (JOSIF)**.
