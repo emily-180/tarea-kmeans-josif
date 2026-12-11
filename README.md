@@ -34,28 +34,6 @@ Os dois clusters identificados apresentaram diferentes níveis de avaliação da
 
 *Figura 1 — Visualização dos agrupamentos obtidos pelo algoritmo K-Means.*
 
-## ▶️ Execução
-
-Clone o repositório:
-
-```bash
-git clone https://github.com/emily-180/tarea-kmeans-josif.git
-cd tarea-kmeans-josif
-```
-
-Crie e ative o ambiente virtual:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-Instale as dependências:
-
-```bash
-pip install -r requirements.txt
-```
-
 ## 🎓 Contexto
 
 Projeto acadêmico desenvolvido durante a disciplina de **Machine Learning** e utilizado como base para trabalho apresentado na **Jornada Científica do IFSULDEMINAS (JOSIF)**.
